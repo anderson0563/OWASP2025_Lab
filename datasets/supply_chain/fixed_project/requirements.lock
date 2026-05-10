@@ -1,0 +1,5 @@
+Flask==3.0.3 --hash=sha256:educational-demo-hash
+requests==2.32.3 --hash=sha256:educational-demo-hash
+Jinja2==3.1.6 --hash=sha256:educational-demo-hash
+PyYAML==6.0.2 --hash=sha256:educational-demo-hash
+

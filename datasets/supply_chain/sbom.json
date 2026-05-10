@@ -1,0 +1,10 @@
+{
+  "sbom_format": "educational-demo",
+  "components": [
+    {"name": "Flask", "version": "3.0.3"},
+    {"name": "requests", "version": "2.32.3"},
+    {"name": "PyYAML", "version": "6.0.2"}
+  ],
+  "notice": "SBOM ficticio para demonstracao em sala."
+}
+

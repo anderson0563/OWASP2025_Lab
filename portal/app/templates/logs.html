@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <h1>Logs de Eventos</h1>
+  <p>Trilha de auditoria do laboratorio.</p>
+</section>
+<table>
+  <thead><tr><th>Data</th><th>Evento</th><th>Usuario</th><th>Alerta</th><th>Detalhes</th></tr></thead>
+  <tbody>
+    {% for log in logs %}
+    <tr>
+      <td>{{ log.created_at }}</td>
+      <td>{{ log.event_type }}</td>
+      <td>{{ log.username }}</td>
+      <td>{{ log.is_alert }}</td>
+      <td><code>{{ log.details }}</code></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
+

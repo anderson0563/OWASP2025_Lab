@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <h1>Documentos</h1>
+  <p>Documentos associados ao usuario autenticado.</p>
+</section>
+{% for doc in docs %}
+<article class="document">
+  <h2>{{ doc.title }}</h2>
+  <p>{{ doc.body }}</p>
+  <span>{{ doc.sensitivity }}</span>
+</article>
+{% endfor %}
+{% endblock %}
+

@@ -1,0 +1,18 @@
+services:
+  portal:
+    build:
+      context: .
+      dockerfile: portal/Dockerfile
+    container_name: owasp-2025-lab-portal
+    environment:
+      VULNERABLE: "${VULNERABLE:-true}"
+      PORT: "8000"
+    ports:
+      - "8000:8000"
+    networks:
+      - owasp_lab
+
+networks:
+  owasp_lab:
+    driver: bridge
+

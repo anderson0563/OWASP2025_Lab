@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <h1>Painel Administrativo</h1>
+  <p>{{ "Acesso concedido sem RBAC forte" if vulnerable else "Acesso validado por RBAC" }}.</p>
+</section>
+<article>
+  <h2>Operacoes administrativas ficticias</h2>
+  <p>Nenhuma acao real e executada fora deste laboratorio local.</p>
+</article>
+{% endblock %}
+

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+instance/
+reports/*.json
+reports/*.html
+!reports/README.md
+

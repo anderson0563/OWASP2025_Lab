@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <h1>Dashboard</h1>
+  <p>{{ user.username }} · {{ user.role }} · modo {{ "vulneravel" if vulnerable else "corrigido" }}</p>
+</section>
+<section class="grid">
+  <article>
+    <h2>Documentos recentes</h2>
+    <ul>
+      {% for doc in docs %}
+      <li><strong>{{ doc.title }}</strong><span>{{ doc.sensitivity }}</span></li>
+      {% endfor %}
+    </ul>
+  </article>
+  <article>
+    <h2>Fluxos do laboratorio</h2>
+    <p>Use as ferramentas em <code>tools/</code> para validar os comportamentos de cada categoria OWASP.</p>
+  </article>
+</section>
+{% endblock %}
+

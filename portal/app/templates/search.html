@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <h1>Busca</h1>
+  <form method="get" action="{{ url_for('lab.search_page') }}" class="inline-form">
+    <input name="q" value="{{ q }}" placeholder="Buscar documentos">
+    <button type="submit">Buscar</button>
+  </form>
+</section>
+<p>Modo {{ "vulneravel" if vulnerable else "corrigido" }}.</p>
+{% for doc in results %}
+<article class="document">
+  <h2>{{ doc.title }}</h2>
+  <p>{{ doc.body }}</p>
+</article>
+{% endfor %}
+{% endblock %}
+

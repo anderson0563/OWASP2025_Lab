@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - OWASP 2025 Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body class="login-page">
+    <main class="login-panel">
+      <h1>OWASP 2025 Lab</h1>
+      <p>Ambiente didatico local. Modo atual: <strong>{{ "VULNERAVEL" if vulnerable else "CORRIGIDO" }}</strong></p>
+      <form method="post" action="{{ url_for('auth.login') }}">
+        <label>Usuario <input name="username" autocomplete="username" value="aluno"></label>
+        <label>Senha <input name="password" type="password" autocomplete="current-password" value="aluno123"></label>
+        <button type="submit">Entrar</button>
+      </form>
+    </main>
+  </body>
+</html>
+

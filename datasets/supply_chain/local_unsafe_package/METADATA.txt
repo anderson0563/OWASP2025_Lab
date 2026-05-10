@@ -1,0 +1,5 @@
+Name: local-unsafe-demo-package
+Version: 0.0.1
+Signed: false
+Purpose: Pacote local ficticio usado para demonstrar falhas de cadeia de suprimentos.
+

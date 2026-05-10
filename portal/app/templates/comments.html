@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <h1>Comentarios</h1>
+  <form method="post" action="{{ url_for('lab.comments_page') }}" class="inline-form">
+    <input name="body" placeholder="Novo comentario">
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+{% for comment in comments %}
+<article class="comment">
+  <strong>{{ comment.author.username }}</strong>
+  {% if vulnerable %}
+  <p>{{ comment.body|safe }}</p>
+  {% else %}
+  <p>{{ comment.body }}</p>
+  {% endif %}
+</article>
+{% endfor %}
+{% endblock %}
+

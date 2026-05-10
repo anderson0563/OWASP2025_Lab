@@ -1,0 +1,4 @@
+Flask
+requests>=2.0
+local-unsafe-demo-package
+
